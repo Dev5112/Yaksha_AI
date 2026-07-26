@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "faqs": "Preguntas Frecuentes",
+    "community": "Comunidad",
+    "documents": "Documentos",
+    "quizzes": "Cuestionarios",
+    "ai_agents": "Agentes de IA",
+    "chatbot": "Chatbot",
+    "leaderboard": "Tabla de Clasificación",
+    "analytics": "Análisis",
+    "knowledge_gaps": "Brechas de Conocimiento",
+    "study_rooms": "Salas de Estudio"
+  },
+  "common": {
+    "language": "Idioma",
+    "logout": "Cerrar sesión",
+    "settings": "Ajustes",
+    "search": "Buscar...",
+    "new_question": "Hacer Pregunta"
+  }
+}

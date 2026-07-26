@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "faqs": "सामान्य प्रश्न",
+    "community": "समुदाय",
+    "documents": "दस्तावेज़",
+    "quizzes": "प्रश्नोत्तरी",
+    "ai_agents": "एआई एजेंट",
+    "chatbot": "चैटबॉट",
+    "leaderboard": "लीडरबोर्ड",
+    "analytics": "एनालिटिक्स",
+    "knowledge_gaps": "ज्ञान अंतराल",
+    "study_rooms": "अध्ययन कक्ष"
+  },
+  "common": {
+    "language": "भाषा",
+    "logout": "लॉग आउट",
+    "settings": "सेटिंग्स",
+    "search": "खोजें...",
+    "new_question": "प्रश्न पूछें"
+  }
+}

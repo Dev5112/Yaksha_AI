@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "faqs": "FAQs",
+    "community": "Community",
+    "documents": "Documents",
+    "quizzes": "Quizzes",
+    "ai_agents": "AI Agents",
+    "chatbot": "Chatbot",
+    "leaderboard": "Leaderboard",
+    "analytics": "Analytics",
+    "knowledge_gaps": "Knowledge Gaps",
+    "study_rooms": "Study Rooms"
+  },
+  "common": {
+    "language": "Language",
+    "logout": "Logout",
+    "settings": "Settings",
+    "search": "Search...",
+    "new_question": "Ask Question"
+  }
+}
