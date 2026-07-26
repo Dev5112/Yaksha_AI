@@ -81,10 +81,10 @@ function UsersTab() {
   });
 
   const roleOptions = [
-    { value: UserRole.USER, label: "User" },
-    { value: UserRole.MODERATOR, label: "Moderator" },
-    { value: UserRole.ADMIN, label: "Admin" },
-  ];
+  { value: UserRole.MODERATOR, label: "Moderator" },
+  { value: UserRole.ADMIN, label: "Admin" },
+];
+
 
   return (
     <div className="space-y-4">
